@@ -1,5 +1,261 @@
 {
   "current": {
+    "gameweek": 12,
+    "generatedAt": "2026-11-30T16:12:59.666Z",
+    "standings": {
+      "145591": {
+        "rank": 7,
+        "total": 758,
+        "playerName": "Lewis Owens"
+      },
+      "211964": {
+        "rank": 8,
+        "total": 750,
+        "playerName": "Mark Haslam"
+      },
+      "737445": {
+        "rank": 9,
+        "total": 748,
+        "playerName": "Yang Zhao"
+      },
+      "782298": {
+        "rank": 10,
+        "total": 741,
+        "playerName": "Tom Eshelby"
+      },
+      "986200": {
+        "rank": 16,
+        "total": 720,
+        "playerName": "Michael Lake"
+      },
+      "1296714": {
+        "rank": 47,
+        "total": 589,
+        "playerName": "Vithurshan Canathas"
+      },
+      "1547189": {
+        "rank": 11,
+        "total": 741,
+        "playerName": "Daniel Mukhtar"
+      },
+      "1576257": {
+        "rank": 26,
+        "total": 696,
+        "playerName": "Dom Chiu"
+      },
+      "1806004": {
+        "rank": 19,
+        "total": 713,
+        "playerName": "Thomas Harper"
+      },
+      "1814199": {
+        "rank": 41,
+        "total": 618,
+        "playerName": "Jan Piedrahita"
+      },
+      "1884325": {
+        "rank": 1,
+        "total": 823,
+        "playerName": "Ryan Burchell"
+      },
+      "1895411": {
+        "rank": 30,
+        "total": 692,
+        "playerName": "Chris Yannakakis"
+      },
+      "2382016": {
+        "rank": 31,
+        "total": 691,
+        "playerName": "Xerxes Panthakee"
+      },
+      "2385082": {
+        "rank": 45,
+        "total": 592,
+        "playerName": "Carlos Byrne"
+      },
+      "2703964": {
+        "rank": 17,
+        "total": 718,
+        "playerName": "Ayan Sengupta"
+      },
+      "2835044": {
+        "rank": 20,
+        "total": 709,
+        "playerName": "Andrew Moses"
+      },
+      "2998340": {
+        "rank": 23,
+        "total": 703,
+        "playerName": "Robert George"
+      },
+      "3081624": {
+        "rank": 39,
+        "total": 648,
+        "playerName": "Ciaran Grimes"
+      },
+      "3113940": {
+        "rank": 42,
+        "total": 615,
+        "playerName": "Luke Bond"
+      },
+      "3390954": {
+        "rank": 15,
+        "total": 727,
+        "playerName": "Sandipan Bose"
+      },
+      "3456681": {
+        "rank": 2,
+        "total": 795,
+        "playerName": "Josh Wong"
+      },
+      "3653264": {
+        "rank": 12,
+        "total": 737,
+        "playerName": "Jessica Galletley"
+      },
+      "3689299": {
+        "rank": 6,
+        "total": 763,
+        "playerName": "Zach Molony"
+      },
+      "3817379": {
+        "rank": 21,
+        "total": 709,
+        "playerName": "Charlie Brown"
+      },
+      "4414293": {
+        "rank": 25,
+        "total": 698,
+        "playerName": "George Simpson"
+      },
+      "4503546": {
+        "rank": 49,
+        "total": 559,
+        "playerName": "Jordan Olney"
+      },
+      "4617748": {
+        "rank": 29,
+        "total": 692,
+        "playerName": "Matt Kemp"
+      },
+      "5166210": {
+        "rank": 33,
+        "total": 682,
+        "playerName": "Samuel David Akinrinwa"
+      },
+      "5221159": {
+        "rank": 13,
+        "total": 733,
+        "playerName": "Jeremy Kay"
+      },
+      "5508573": {
+        "rank": 3,
+        "total": 791,
+        "playerName": "Louis Abbott"
+      },
+      "5741115": {
+        "rank": 32,
+        "total": 687,
+        "playerName": "Giorgio Fiumefreddo"
+      },
+      "6069302": {
+        "rank": 5,
+        "total": 764,
+        "playerName": "Jack Williams"
+      },
+      "6085721": {
+        "rank": 46,
+        "total": 590,
+        "playerName": "Brett Kennedy"
+      },
+      "6291766": {
+        "rank": 50,
+        "total": 519,
+        "playerName": "Christian Stern"
+      },
+      "6712985": {
+        "rank": 36,
+        "total": 666,
+        "playerName": "Emma Coles"
+      },
+      "6717668": {
+        "rank": 38,
+        "total": 649,
+        "playerName": "Rob Stratton"
+      },
+      "6743610": {
+        "rank": 4,
+        "total": 775,
+        "playerName": "Josh Cottrell"
+      },
+      "7295221": {
+        "rank": 24,
+        "total": 702,
+        "playerName": "Shane McMullan"
+      },
+      "7300661": {
+        "rank": 27,
+        "total": 693,
+        "playerName": "Jack Hurst"
+      },
+      "7697961": {
+        "rank": 40,
+        "total": 625,
+        "playerName": "Bart Biernat"
+      },
+      "7773147": {
+        "rank": 14,
+        "total": 731,
+        "playerName": "Oscar Fowler"
+      },
+      "7896652": {
+        "rank": 35,
+        "total": 671,
+        "playerName": "Abby Debell"
+      },
+      "7942521": {
+        "rank": 34,
+        "total": 674,
+        "playerName": "Jess Riley"
+      },
+      "7978863": {
+        "rank": 28,
+        "total": 693,
+        "playerName": "samuel evatt"
+      },
+      "8039556": {
+        "rank": 44,
+        "total": 603,
+        "playerName": "Katie Quaite"
+      },
+      "8263543": {
+        "rank": 22,
+        "total": 706,
+        "playerName": "Jean Wu"
+      },
+      "8281881": {
+        "rank": 37,
+        "total": 654,
+        "playerName": "Alex Spring"
+      },
+      "8603104": {
+        "rank": 18,
+        "total": 715,
+        "playerName": "Martin Allison"
+      },
+      "8679852": {
+        "rank": 43,
+        "total": 603,
+        "playerName": "Shabab Mahmood"
+      },
+      "8921770": {
+        "rank": 48,
+        "total": 575,
+        "playerName": "Richard Onsiong"
+      }
+    }
+  },
+  "previous": {
     "gameweek": 11,
     "generatedAt": "2026-11-24T14:53:06.720Z",
     "standings": {
@@ -255,262 +511,6 @@
       }
     }
   },
-  "previous": {
-    "gameweek": 10,
-    "generatedAt": "2026-11-09T17:45:42.568Z",
-    "standings": {
-      "145591": {
-        "rank": 6,
-        "total": 672,
-        "playerName": "Lewis Owens"
-      },
-      "211964": {
-        "rank": 8,
-        "total": 657,
-        "playerName": "Mark Haslam"
-      },
-      "737445": {
-        "rank": 9,
-        "total": 656,
-        "playerName": "Yang Zhao"
-      },
-      "782298": {
-        "rank": 10,
-        "total": 656,
-        "playerName": "Tom Eshelby"
-      },
-      "986200": {
-        "rank": 15,
-        "total": 637,
-        "playerName": "Michael Lake"
-      },
-      "1296714": {
-        "rank": 46,
-        "total": 510,
-        "playerName": "Vithurshan Canathas"
-      },
-      "1547189": {
-        "rank": 16,
-        "total": 637,
-        "playerName": "Daniel Mukhtar"
-      },
-      "1576257": {
-        "rank": 22,
-        "total": 617,
-        "playerName": "Dom Chiu"
-      },
-      "1806004": {
-        "rank": 26,
-        "total": 615,
-        "playerName": "Thomas Harper"
-      },
-      "1814199": {
-        "rank": 39,
-        "total": 549,
-        "playerName": "Jan Piedrahita"
-      },
-      "1884325": {
-        "rank": 1,
-        "total": 725,
-        "playerName": "Ryan Burchell"
-      },
-      "1895411": {
-        "rank": 30,
-        "total": 609,
-        "playerName": "Chris Yannakakis"
-      },
-      "2382016": {
-        "rank": 24,
-        "total": 616,
-        "playerName": "Xerxes Panthakee"
-      },
-      "2385082": {
-        "rank": 44,
-        "total": 516,
-        "playerName": "Carlos Byrne"
-      },
-      "2703964": {
-        "rank": 18,
-        "total": 635,
-        "playerName": "Ayan Sengupta"
-      },
-      "2835044": {
-        "rank": 29,
-        "total": 610,
-        "playerName": "Andrew Moses"
-      },
-      "2998340": {
-        "rank": 19,
-        "total": 631,
-        "playerName": "Robert George"
-      },
-      "3081624": {
-        "rank": 40,
-        "total": 539,
-        "playerName": "Ciaran Grimes"
-      },
-      "3113940": {
-        "rank": 38,
-        "total": 549,
-        "playerName": "Luke Bond"
-      },
-      "3390954": {
-        "rank": 12,
-        "total": 651,
-        "playerName": "Sandipan Bose"
-      },
-      "3456681": {
-        "rank": 2,
-        "total": 711,
-        "playerName": "Josh Wong"
-      },
-      "3653264": {
-        "rank": 17,
-        "total": 636,
-        "playerName": "Jessica Galletley"
-      },
-      "3689299": {
-        "rank": 5,
-        "total": 683,
-        "playerName": "Zach Molony"
-      },
-      "3817379": {
-        "rank": 27,
-        "total": 614,
-        "playerName": "Charlie Brown"
-      },
-      "4414293": {
-        "rank": 28,
-        "total": 613,
-        "playerName": "George Simpson"
-      },
-      "4503546": {
-        "rank": 48,
-        "total": 483,
-        "playerName": "Jordan Olney"
-      },
-      "4617748": {
-        "rank": 23,
-        "total": 617,
-        "playerName": "Matt Kemp"
-      },
-      "5166210": {
-        "rank": 32,
-        "total": 603,
-        "playerName": "Samuel David Akinrinwa"
-      },
-      "5221159": {
-        "rank": 13,
-        "total": 641,
-        "playerName": "Jeremy Kay"
-      },
-      "5508573": {
-        "rank": 3,
-        "total": 696,
-        "playerName": "Louis Abbott"
-      },
-      "5741115": {
-        "rank": 34,
-        "total": 597,
-        "playerName": "Giorgio Fiumefreddo"
-      },
-      "6069302": {
-        "rank": 4,
-        "total": 689,
-        "playerName": "Jack Williams"
-      },
-      "6085721": {
-        "rank": 47,
-        "total": 500,
-        "playerName": "Brett Kennedy"
-      },
-      "6291766": {
-        "rank": 50,
-        "total": 458,
-        "playerName": "Christian Stern"
-      },
-      "6712985": {
-        "rank": 41,
-        "total": 537,
-        "playerName": "Emma Coles"
-      },
-      "6717668": {
-        "rank": 36,
-        "total": 559,
-        "playerName": "Rob Stratton"
-      },
-      "6743610": {
-        "rank": 7,
-        "total": 671,
-        "playerName": "Josh Cottrell"
-      },
-      "7295221": {
-        "rank": 25,
-        "total": 615,
-        "playerName": "Shane McMullan"
-      },
-      "7300661": {
-        "rank": 33,
-        "total": 599,
-        "playerName": "Jack Hurst"
-      },
-      "7697961": {
-        "rank": 42,
-        "total": 535,
-        "playerName": "Bart Biernat"
-      },
-      "7773147": {
-        "rank": 11,
-        "total": 652,
-        "playerName": "Oscar Fowler"
-      },
-      "7896652": {
-        "rank": 31,
-        "total": 603,
-        "playerName": "Abby Debell"
-      },
-      "7942521": {
-        "rank": 35,
-        "total": 595,
-        "playerName": "Jess Riley"
-      },
-      "7978863": {
-        "rank": 20,
-        "total": 621,
-        "playerName": "samuel evatt"
-      },
-      "8039556": {
-        "rank": 43,
-        "total": 523,
-        "playerName": "Katie Quaite"
-      },
-      "8263543": {
-        "rank": 21,
-        "total": 621,
-        "playerName": "Jean Wu"
-      },
-      "8281881": {
-        "rank": 37,
-        "total": 555,
-        "playerName": "Alex Spring"
-      },
-      "8603104": {
-        "rank": 14,
-        "total": 637,
-        "playerName": "Martin Allison"
-      },
-      "8679852": {
-        "rank": 45,
-        "total": 514,
-        "playerName": "Shabab Mahmood"
-      },
-      "8921770": {
-        "rank": 49,
-        "total": 471,
-        "playerName": "Richard Onsiong"
-      }
-    }
-  },
   "rankHistory": {
     "145591": [
       {
@@ -531,6 +531,10 @@
       },
       {
         "gameweek": 11,
+        "rank": 7
+      },
+      {
+        "gameweek": 12,
         "rank": 7
       }
     ],
@@ -578,6 +582,10 @@
       {
         "gameweek": 11,
         "rank": 8
+      },
+      {
+        "gameweek": 12,
+        "rank": 8
       }
     ],
     "737445": [
@@ -623,6 +631,10 @@
       },
       {
         "gameweek": 11,
+        "rank": 9
+      },
+      {
+        "gameweek": 12,
         "rank": 9
       }
     ],
@@ -670,6 +682,10 @@
       {
         "gameweek": 11,
         "rank": 10
+      },
+      {
+        "gameweek": 12,
+        "rank": 10
       }
     ],
     "986200": [
@@ -716,6 +732,10 @@
       {
         "gameweek": 11,
         "rank": 20
+      },
+      {
+        "gameweek": 12,
+        "rank": 16
       }
     ],
     "1296714": [
@@ -762,6 +782,10 @@
       {
         "gameweek": 11,
         "rank": 44
+      },
+      {
+        "gameweek": 12,
+        "rank": 47
       }
     ],
     "1547189": [
@@ -808,6 +832,10 @@
       {
         "gameweek": 11,
         "rank": 14
+      },
+      {
+        "gameweek": 12,
+        "rank": 11
       }
     ],
     "1576257": [
@@ -854,6 +882,10 @@
       {
         "gameweek": 11,
         "rank": 24
+      },
+      {
+        "gameweek": 12,
+        "rank": 26
       }
     ],
     "1806004": [
@@ -900,6 +932,10 @@
       {
         "gameweek": 11,
         "rank": 21
+      },
+      {
+        "gameweek": 12,
+        "rank": 19
       }
     ],
     "1814199": [
@@ -946,6 +982,10 @@
       {
         "gameweek": 11,
         "rank": 38
+      },
+      {
+        "gameweek": 12,
+        "rank": 41
       }
     ],
     "1884325": [
@@ -991,6 +1031,10 @@
       },
       {
         "gameweek": 11,
+        "rank": 1
+      },
+      {
+        "gameweek": 12,
         "rank": 1
       }
     ],
@@ -1038,6 +1082,10 @@
       {
         "gameweek": 11,
         "rank": 31
+      },
+      {
+        "gameweek": 12,
+        "rank": 30
       }
     ],
     "2382016": [
@@ -1084,6 +1132,10 @@
       {
         "gameweek": 11,
         "rank": 26
+      },
+      {
+        "gameweek": 12,
+        "rank": 31
       }
     ],
     "2385082": [
@@ -1129,6 +1181,10 @@
       },
       {
         "gameweek": 11,
+        "rank": 45
+      },
+      {
+        "gameweek": 12,
         "rank": 45
       }
     ],
@@ -1176,6 +1232,10 @@
       {
         "gameweek": 11,
         "rank": 18
+      },
+      {
+        "gameweek": 12,
+        "rank": 17
       }
     ],
     "2835044": [
@@ -1222,6 +1282,10 @@
       {
         "gameweek": 11,
         "rank": 27
+      },
+      {
+        "gameweek": 12,
+        "rank": 20
       }
     ],
     "2998340": [
@@ -1268,6 +1332,10 @@
       {
         "gameweek": 11,
         "rank": 19
+      },
+      {
+        "gameweek": 12,
+        "rank": 23
       }
     ],
     "3081624": [
@@ -1314,6 +1382,10 @@
       {
         "gameweek": 11,
         "rank": 37
+      },
+      {
+        "gameweek": 12,
+        "rank": 39
       }
     ],
     "3113940": [
@@ -1360,6 +1432,10 @@
       {
         "gameweek": 11,
         "rank": 41
+      },
+      {
+        "gameweek": 12,
+        "rank": 42
       }
     ],
     "3390954": [
@@ -1406,6 +1482,10 @@
       {
         "gameweek": 11,
         "rank": 12
+      },
+      {
+        "gameweek": 12,
+        "rank": 15
       }
     ],
     "3456681": [
@@ -1452,6 +1532,10 @@
       {
         "gameweek": 11,
         "rank": 2
+      },
+      {
+        "gameweek": 12,
+        "rank": 2
       }
     ],
     "3653264": [
@@ -1494,6 +1578,10 @@
       {
         "gameweek": 11,
         "rank": 15
+      },
+      {
+        "gameweek": 12,
+        "rank": 12
       }
     ],
     "3689299": [
@@ -1540,6 +1628,10 @@
       {
         "gameweek": 11,
         "rank": 4
+      },
+      {
+        "gameweek": 12,
+        "rank": 6
       }
     ],
     "3817379": [
@@ -1586,6 +1678,10 @@
       {
         "gameweek": 11,
         "rank": 17
+      },
+      {
+        "gameweek": 12,
+        "rank": 21
       }
     ],
     "4414293": [
@@ -1631,6 +1727,10 @@
       },
       {
         "gameweek": 11,
+        "rank": 25
+      },
+      {
+        "gameweek": 12,
         "rank": 25
       }
     ],
@@ -1678,6 +1778,10 @@
       {
         "gameweek": 11,
         "rank": 48
+      },
+      {
+        "gameweek": 12,
+        "rank": 49
       }
     ],
     "4617748": [
@@ -1723,6 +1827,10 @@
       },
       {
         "gameweek": 11,
+        "rank": 29
+      },
+      {
+        "gameweek": 12,
         "rank": 29
       }
     ],
@@ -1770,6 +1878,10 @@
       {
         "gameweek": 11,
         "rank": 33
+      },
+      {
+        "gameweek": 12,
+        "rank": 33
       }
     ],
     "5221159": [
@@ -1815,6 +1927,10 @@
       },
       {
         "gameweek": 11,
+        "rank": 13
+      },
+      {
+        "gameweek": 12,
         "rank": 13
       }
     ],
@@ -1862,6 +1978,10 @@
       {
         "gameweek": 11,
         "rank": 3
+      },
+      {
+        "gameweek": 12,
+        "rank": 3
       }
     ],
     "5741115": [
@@ -1907,6 +2027,10 @@
       },
       {
         "gameweek": 11,
+        "rank": 32
+      },
+      {
+        "gameweek": 12,
         "rank": 32
       }
     ],
@@ -1954,6 +2078,10 @@
       {
         "gameweek": 11,
         "rank": 5
+      },
+      {
+        "gameweek": 12,
+        "rank": 5
       }
     ],
     "6085721": [
@@ -1999,6 +2127,10 @@
       },
       {
         "gameweek": 11,
+        "rank": 46
+      },
+      {
+        "gameweek": 12,
         "rank": 46
       }
     ],
@@ -2046,6 +2178,10 @@
       {
         "gameweek": 11,
         "rank": 50
+      },
+      {
+        "gameweek": 12,
+        "rank": 50
       }
     ],
     "6712985": [
@@ -2092,6 +2228,10 @@
       {
         "gameweek": 11,
         "rank": 40
+      },
+      {
+        "gameweek": 12,
+        "rank": 36
       }
     ],
     "6717668": [
@@ -2138,6 +2278,10 @@
       {
         "gameweek": 11,
         "rank": 39
+      },
+      {
+        "gameweek": 12,
+        "rank": 38
       }
     ],
     "6743610": [
@@ -2184,6 +2328,10 @@
       {
         "gameweek": 11,
         "rank": 6
+      },
+      {
+        "gameweek": 12,
+        "rank": 4
       }
     ],
     "7295221": [
@@ -2230,6 +2378,10 @@
       {
         "gameweek": 11,
         "rank": 23
+      },
+      {
+        "gameweek": 12,
+        "rank": 24
       }
     ],
     "7300661": [
@@ -2276,6 +2428,10 @@
       {
         "gameweek": 11,
         "rank": 29
+      },
+      {
+        "gameweek": 12,
+        "rank": 27
       }
     ],
     "7697961": [
@@ -2322,6 +2478,10 @@
       {
         "gameweek": 11,
         "rank": 43
+      },
+      {
+        "gameweek": 12,
+        "rank": 40
       }
     ],
     "7773147": [
@@ -2368,6 +2528,10 @@
       {
         "gameweek": 11,
         "rank": 11
+      },
+      {
+        "gameweek": 12,
+        "rank": 14
       }
     ],
     "7896652": [
@@ -2414,6 +2578,10 @@
       {
         "gameweek": 11,
         "rank": 34
+      },
+      {
+        "gameweek": 12,
+        "rank": 35
       }
     ],
     "7942521": [
@@ -2456,6 +2624,10 @@
       {
         "gameweek": 11,
         "rank": 35
+      },
+      {
+        "gameweek": 12,
+        "rank": 34
       }
     ],
     "7978863": [
@@ -2501,6 +2673,10 @@
       },
       {
         "gameweek": 11,
+        "rank": 28
+      },
+      {
+        "gameweek": 12,
         "rank": 28
       }
     ],
@@ -2548,6 +2724,10 @@
       {
         "gameweek": 11,
         "rank": 42
+      },
+      {
+        "gameweek": 12,
+        "rank": 44
       }
     ],
     "8263543": [
@@ -2569,6 +2749,10 @@
       },
       {
         "gameweek": 11,
+        "rank": 22
+      },
+      {
+        "gameweek": 12,
         "rank": 22
       }
     ],
@@ -2616,6 +2800,10 @@
       {
         "gameweek": 11,
         "rank": 36
+      },
+      {
+        "gameweek": 12,
+        "rank": 37
       }
     ],
     "8603104": [
@@ -2662,6 +2850,10 @@
       {
         "gameweek": 11,
         "rank": 16
+      },
+      {
+        "gameweek": 12,
+        "rank": 18
       }
     ],
     "8679852": [
@@ -2708,6 +2900,10 @@
       {
         "gameweek": 11,
         "rank": 47
+      },
+      {
+        "gameweek": 12,
+        "rank": 43
       }
     ],
     "8921770": [
@@ -2750,1353 +2946,1413 @@
       {
         "gameweek": 11,
         "rank": 49
+      },
+      {
+        "gameweek": 12,
+        "rank": 48
       }
     ]
   },
   "benchWarmerStreaks": {
-    "1884325:496": {
+    "1884325:1": {
       "entry": 1884325,
-      "element": 496,
-      "gameweek": 11,
-      "lastGameweek": 11,
-      "streak": 2
-    },
-    "1884325:40": {
-      "entry": 1884325,
-      "element": 40,
-      "gameweek": 11,
-      "lastGameweek": 11,
+      "element": 1,
+      "gameweek": 12,
+      "lastGameweek": 12,
       "streak": 1
-    },
-    "1884325:346": {
-      "entry": 1884325,
-      "element": 346,
-      "gameweek": 11,
-      "lastGameweek": 11,
-      "streak": 3
     },
     "1884325:94": {
       "entry": 1884325,
       "element": 94,
-      "gameweek": 11,
-      "lastGameweek": 11,
-      "streak": 2
+      "gameweek": 12,
+      "lastGameweek": 12,
+      "streak": 3
+    },
+    "1884325:236": {
+      "entry": 1884325,
+      "element": 236,
+      "gameweek": 12,
+      "lastGameweek": 12,
+      "streak": 1
+    },
+    "1884325:4": {
+      "entry": 1884325,
+      "element": 4,
+      "gameweek": 12,
+      "lastGameweek": 12,
+      "streak": 1
     },
     "3456681:302": {
       "entry": 3456681,
       "element": 302,
-      "gameweek": 11,
-      "lastGameweek": 11,
-      "streak": 8
+      "gameweek": 12,
+      "lastGameweek": 12,
+      "streak": 9
     },
     "3456681:68": {
       "entry": 3456681,
       "element": 68,
-      "gameweek": 11,
-      "lastGameweek": 11,
-      "streak": 1
+      "gameweek": 12,
+      "lastGameweek": 12,
+      "streak": 2
     },
     "3456681:503": {
       "entry": 3456681,
       "element": 503,
-      "gameweek": 11,
-      "lastGameweek": 11,
-      "streak": 1
-    },
-    "3456681:449": {
-      "entry": 3456681,
-      "element": 449,
-      "gameweek": 11,
-      "lastGameweek": 11,
+      "gameweek": 12,
+      "lastGameweek": 12,
       "streak": 2
+    },
+    "3456681:31": {
+      "entry": 3456681,
+      "element": 31,
+      "gameweek": 12,
+      "lastGameweek": 12,
+      "streak": 1
     },
     "5508573:496": {
       "entry": 5508573,
       "element": 496,
-      "gameweek": 11,
-      "lastGameweek": 11,
-      "streak": 2
+      "gameweek": 12,
+      "lastGameweek": 12,
+      "streak": 3
+    },
+    "5508573:8": {
+      "entry": 5508573,
+      "element": 8,
+      "gameweek": 12,
+      "lastGameweek": 12,
+      "streak": 1
     },
     "5508573:53": {
       "entry": 5508573,
       "element": 53,
-      "gameweek": 11,
-      "lastGameweek": 11,
-      "streak": 1
-    },
-    "5508573:88": {
-      "entry": 5508573,
-      "element": 88,
-      "gameweek": 11,
-      "lastGameweek": 11,
+      "gameweek": 12,
+      "lastGameweek": 12,
       "streak": 2
     },
     "5508573:586": {
       "entry": 5508573,
       "element": 586,
-      "gameweek": 11,
-      "lastGameweek": 11,
+      "gameweek": 12,
+      "lastGameweek": 12,
+      "streak": 3
+    },
+    "6743610:496": {
+      "entry": 6743610,
+      "element": 496,
+      "gameweek": 12,
+      "lastGameweek": 12,
       "streak": 2
     },
-    "3689299:497": {
-      "entry": 3689299,
-      "element": 497,
-      "gameweek": 11,
-      "lastGameweek": 11,
-      "streak": 9
+    "6743610:156": {
+      "entry": 6743610,
+      "element": 156,
+      "gameweek": 12,
+      "lastGameweek": 12,
+      "streak": 2
     },
-    "3689299:68": {
-      "entry": 3689299,
-      "element": 68,
-      "gameweek": 11,
-      "lastGameweek": 11,
-      "streak": 1
+    "6743610:427": {
+      "entry": 6743610,
+      "element": 427,
+      "gameweek": 12,
+      "lastGameweek": 12,
+      "streak": 2
     },
-    "3689299:8": {
-      "entry": 3689299,
-      "element": 8,
-      "gameweek": 11,
-      "lastGameweek": 11,
-      "streak": 1
-    },
-    "3689299:286": {
-      "entry": 3689299,
-      "element": 286,
-      "gameweek": 11,
-      "lastGameweek": 11,
+    "6743610:254": {
+      "entry": 6743610,
+      "element": 254,
+      "gameweek": 12,
+      "lastGameweek": 12,
       "streak": 2
     },
     "6069302:58": {
       "entry": 6069302,
       "element": 58,
-      "gameweek": 11,
-      "lastGameweek": 11,
-      "streak": 9
-    },
-    "6069302:112": {
-      "entry": 6069302,
-      "element": 112,
-      "gameweek": 11,
-      "lastGameweek": 11,
-      "streak": 2
+      "gameweek": 12,
+      "lastGameweek": 12,
+      "streak": 10
     },
     "6069302:512": {
       "entry": 6069302,
       "element": 512,
-      "gameweek": 11,
-      "lastGameweek": 11,
-      "streak": 2
+      "gameweek": 12,
+      "lastGameweek": 12,
+      "streak": 3
+    },
+    "6069302:31": {
+      "entry": 6069302,
+      "element": 31,
+      "gameweek": 12,
+      "lastGameweek": 12,
+      "streak": 1
     },
     "6069302:279": {
       "entry": 6069302,
       "element": 279,
-      "gameweek": 11,
-      "lastGameweek": 11,
+      "gameweek": 12,
+      "lastGameweek": 12,
+      "streak": 3
+    },
+    "3689299:497": {
+      "entry": 3689299,
+      "element": 497,
+      "gameweek": 12,
+      "lastGameweek": 12,
+      "streak": 10
+    },
+    "3689299:411": {
+      "entry": 3689299,
+      "element": 411,
+      "gameweek": 12,
+      "lastGameweek": 12,
+      "streak": 1
+    },
+    "3689299:8": {
+      "entry": 3689299,
+      "element": 8,
+      "gameweek": 12,
+      "lastGameweek": 12,
       "streak": 2
     },
-    "6743610:496": {
-      "entry": 6743610,
-      "element": 496,
-      "gameweek": 11,
-      "lastGameweek": 11,
-      "streak": 1
-    },
-    "6743610:156": {
-      "entry": 6743610,
-      "element": 156,
-      "gameweek": 11,
-      "lastGameweek": 11,
-      "streak": 1
-    },
-    "6743610:427": {
-      "entry": 6743610,
-      "element": 427,
-      "gameweek": 11,
-      "lastGameweek": 11,
-      "streak": 1
-    },
-    "6743610:254": {
-      "entry": 6743610,
-      "element": 254,
-      "gameweek": 11,
-      "lastGameweek": 11,
+    "3689299:154": {
+      "entry": 3689299,
+      "element": 154,
+      "gameweek": 12,
+      "lastGameweek": 12,
       "streak": 1
     },
     "145591:497": {
       "entry": 145591,
       "element": 497,
-      "gameweek": 11,
-      "lastGameweek": 11,
-      "streak": 5
+      "gameweek": 12,
+      "lastGameweek": 12,
+      "streak": 6
     },
     "145591:334": {
       "entry": 145591,
       "element": 334,
-      "gameweek": 11,
-      "lastGameweek": 11,
-      "streak": 1
+      "gameweek": 12,
+      "lastGameweek": 12,
+      "streak": 2
     },
     "145591:268": {
       "entry": 145591,
       "element": 268,
-      "gameweek": 11,
-      "lastGameweek": 11,
-      "streak": 1
+      "gameweek": 12,
+      "lastGameweek": 12,
+      "streak": 2
     },
     "145591:650": {
       "entry": 145591,
       "element": 650,
-      "gameweek": 11,
-      "lastGameweek": 11,
-      "streak": 3
+      "gameweek": 12,
+      "lastGameweek": 12,
+      "streak": 4
+    },
+    "211964:1": {
+      "entry": 211964,
+      "element": 1,
+      "gameweek": 12,
+      "lastGameweek": 12,
+      "streak": 1
+    },
+    "211964:53": {
+      "entry": 211964,
+      "element": 53,
+      "gameweek": 12,
+      "lastGameweek": 12,
+      "streak": 1
+    },
+    "211964:249": {
+      "entry": 211964,
+      "element": 249,
+      "gameweek": 12,
+      "lastGameweek": 12,
+      "streak": 1
+    },
+    "211964:8": {
+      "entry": 211964,
+      "element": 8,
+      "gameweek": 12,
+      "lastGameweek": 12,
+      "streak": 1
     },
     "737445:496": {
       "entry": 737445,
       "element": 496,
-      "gameweek": 11,
-      "lastGameweek": 11,
-      "streak": 5
+      "gameweek": 12,
+      "lastGameweek": 12,
+      "streak": 6
     },
-    "737445:45": {
+    "737445:399": {
       "entry": 737445,
-      "element": 45,
-      "gameweek": 11,
-      "lastGameweek": 11,
+      "element": 399,
+      "gameweek": 12,
+      "lastGameweek": 12,
       "streak": 1
     },
     "737445:173": {
       "entry": 737445,
       "element": 173,
-      "gameweek": 11,
-      "lastGameweek": 11,
-      "streak": 3
+      "gameweek": 12,
+      "lastGameweek": 12,
+      "streak": 4
     },
     "737445:334": {
       "entry": 737445,
       "element": 334,
-      "gameweek": 11,
-      "lastGameweek": 11,
-      "streak": 2
+      "gameweek": 12,
+      "lastGameweek": 12,
+      "streak": 3
     },
-    "782298:302": {
+    "782298:496": {
       "entry": 782298,
-      "element": 302,
-      "gameweek": 11,
-      "lastGameweek": 11,
-      "streak": 6
+      "element": 496,
+      "gameweek": 12,
+      "lastGameweek": 12,
+      "streak": 1
     },
     "782298:173": {
       "entry": 782298,
       "element": 173,
-      "gameweek": 11,
-      "lastGameweek": 11,
-      "streak": 3
+      "gameweek": 12,
+      "lastGameweek": 12,
+      "streak": 4
     },
     "782298:165": {
       "entry": 782298,
       "element": 165,
-      "gameweek": 11,
-      "lastGameweek": 11,
-      "streak": 4
+      "gameweek": 12,
+      "lastGameweek": 12,
+      "streak": 5
     },
     "782298:290": {
       "entry": 782298,
       "element": 290,
-      "gameweek": 11,
-      "lastGameweek": 11,
-      "streak": 4
-    },
-    "7773147:109": {
-      "entry": 7773147,
-      "element": 109,
-      "gameweek": 11,
-      "lastGameweek": 11,
-      "streak": 1
-    },
-    "7773147:112": {
-      "entry": 7773147,
-      "element": 112,
-      "gameweek": 11,
-      "lastGameweek": 11,
-      "streak": 1
-    },
-    "7773147:427": {
-      "entry": 7773147,
-      "element": 427,
-      "gameweek": 11,
-      "lastGameweek": 11,
-      "streak": 1
-    },
-    "7773147:127": {
-      "entry": 7773147,
-      "element": 127,
-      "gameweek": 11,
-      "lastGameweek": 11,
-      "streak": 2
-    },
-    "3390954:109": {
-      "entry": 3390954,
-      "element": 109,
-      "gameweek": 11,
-      "lastGameweek": 11,
-      "streak": 3
-    },
-    "3390954:237": {
-      "entry": 3390954,
-      "element": 237,
-      "gameweek": 11,
-      "lastGameweek": 11,
-      "streak": 3
-    },
-    "3390954:53": {
-      "entry": 3390954,
-      "element": 53,
-      "gameweek": 11,
-      "lastGameweek": 11,
-      "streak": 1
-    },
-    "3390954:68": {
-      "entry": 3390954,
-      "element": 68,
-      "gameweek": 11,
-      "lastGameweek": 11,
-      "streak": 1
-    },
-    "5221159:250": {
-      "entry": 5221159,
-      "element": 250,
-      "gameweek": 11,
-      "lastGameweek": 11,
-      "streak": 1
-    },
-    "5221159:286": {
-      "entry": 5221159,
-      "element": 286,
-      "gameweek": 11,
-      "lastGameweek": 11,
-      "streak": 2
-    },
-    "5221159:290": {
-      "entry": 5221159,
-      "element": 290,
-      "gameweek": 11,
-      "lastGameweek": 11,
-      "streak": 1
-    },
-    "5221159:173": {
-      "entry": 5221159,
-      "element": 173,
-      "gameweek": 11,
-      "lastGameweek": 11,
-      "streak": 11
+      "gameweek": 12,
+      "lastGameweek": 12,
+      "streak": 5
     },
     "1547189:301": {
       "entry": 1547189,
       "element": 301,
-      "gameweek": 11,
-      "lastGameweek": 11,
-      "streak": 8
+      "gameweek": 12,
+      "lastGameweek": 12,
+      "streak": 9
+    },
+    "1547189:8": {
+      "entry": 1547189,
+      "element": 8,
+      "gameweek": 12,
+      "lastGameweek": 12,
+      "streak": 1
     },
     "1547189:290": {
       "entry": 1547189,
       "element": 290,
-      "gameweek": 11,
-      "lastGameweek": 11,
-      "streak": 2
-    },
-    "1547189:445": {
-      "entry": 1547189,
-      "element": 445,
-      "gameweek": 11,
-      "lastGameweek": 11,
+      "gameweek": 12,
+      "lastGameweek": 12,
       "streak": 3
     },
-    "1547189:165": {
+    "1547189:259": {
       "entry": 1547189,
-      "element": 165,
-      "gameweek": 11,
-      "lastGameweek": 11,
-      "streak": 4
+      "element": 259,
+      "gameweek": 12,
+      "lastGameweek": 12,
+      "streak": 1
     },
-    "3653264:109": {
+    "3653264:1": {
       "entry": 3653264,
-      "element": 109,
-      "gameweek": 11,
-      "lastGameweek": 11,
-      "streak": 4
+      "element": 1,
+      "gameweek": 12,
+      "lastGameweek": 12,
+      "streak": 1
     },
-    "3653264:346": {
+    "3653264:399": {
       "entry": 3653264,
-      "element": 346,
-      "gameweek": 11,
-      "lastGameweek": 11,
+      "element": 399,
+      "gameweek": 12,
+      "lastGameweek": 12,
       "streak": 1
     },
     "3653264:605": {
       "entry": 3653264,
       "element": 605,
-      "gameweek": 11,
-      "lastGameweek": 11,
+      "gameweek": 12,
+      "lastGameweek": 12,
+      "streak": 8
+    },
+    "3653264:499": {
+      "entry": 3653264,
+      "element": 499,
+      "gameweek": 12,
+      "lastGameweek": 12,
+      "streak": 1
+    },
+    "5221159:250": {
+      "entry": 5221159,
+      "element": 250,
+      "gameweek": 12,
+      "lastGameweek": 12,
+      "streak": 2
+    },
+    "5221159:286": {
+      "entry": 5221159,
+      "element": 286,
+      "gameweek": 12,
+      "lastGameweek": 12,
+      "streak": 3
+    },
+    "5221159:290": {
+      "entry": 5221159,
+      "element": 290,
+      "gameweek": 12,
+      "lastGameweek": 12,
+      "streak": 2
+    },
+    "5221159:173": {
+      "entry": 5221159,
+      "element": 173,
+      "gameweek": 12,
+      "lastGameweek": 12,
+      "streak": 12
+    },
+    "7773147:1": {
+      "entry": 7773147,
+      "element": 1,
+      "gameweek": 12,
+      "lastGameweek": 12,
+      "streak": 1
+    },
+    "7773147:31": {
+      "entry": 7773147,
+      "element": 31,
+      "gameweek": 12,
+      "lastGameweek": 12,
+      "streak": 1
+    },
+    "7773147:8": {
+      "entry": 7773147,
+      "element": 8,
+      "gameweek": 12,
+      "lastGameweek": 12,
+      "streak": 1
+    },
+    "7773147:399": {
+      "entry": 7773147,
+      "element": 399,
+      "gameweek": 12,
+      "lastGameweek": 12,
+      "streak": 1
+    },
+    "3390954:109": {
+      "entry": 3390954,
+      "element": 109,
+      "gameweek": 12,
+      "lastGameweek": 12,
+      "streak": 4
+    },
+    "3390954:237": {
+      "entry": 3390954,
+      "element": 237,
+      "gameweek": 12,
+      "lastGameweek": 12,
+      "streak": 4
+    },
+    "3390954:53": {
+      "entry": 3390954,
+      "element": 53,
+      "gameweek": 12,
+      "lastGameweek": 12,
+      "streak": 2
+    },
+    "3390954:68": {
+      "entry": 3390954,
+      "element": 68,
+      "gameweek": 12,
+      "lastGameweek": 12,
+      "streak": 2
+    },
+    "986200:109": {
+      "entry": 986200,
+      "element": 109,
+      "gameweek": 12,
+      "lastGameweek": 12,
+      "streak": 1
+    },
+    "986200:399": {
+      "entry": 986200,
+      "element": 399,
+      "gameweek": 12,
+      "lastGameweek": 12,
+      "streak": 1
+    },
+    "986200:449": {
+      "entry": 986200,
+      "element": 449,
+      "gameweek": 12,
+      "lastGameweek": 12,
+      "streak": 2
+    },
+    "986200:173": {
+      "entry": 986200,
+      "element": 173,
+      "gameweek": 12,
+      "lastGameweek": 12,
+      "streak": 9
+    },
+    "2703964:1": {
+      "entry": 2703964,
+      "element": 1,
+      "gameweek": 12,
+      "lastGameweek": 12,
+      "streak": 1
+    },
+    "2703964:427": {
+      "entry": 2703964,
+      "element": 427,
+      "gameweek": 12,
+      "lastGameweek": 12,
+      "streak": 1
+    },
+    "2703964:277": {
+      "entry": 2703964,
+      "element": 277,
+      "gameweek": 12,
+      "lastGameweek": 12,
       "streak": 7
     },
-    "3653264:305": {
-      "entry": 3653264,
-      "element": 305,
-      "gameweek": 11,
-      "lastGameweek": 11,
-      "streak": 3
+    "2703964:321": {
+      "entry": 2703964,
+      "element": 321,
+      "gameweek": 12,
+      "lastGameweek": 12,
+      "streak": 7
     },
     "8603104:109": {
       "entry": 8603104,
       "element": 109,
-      "gameweek": 11,
-      "lastGameweek": 11,
-      "streak": 1
+      "gameweek": 12,
+      "lastGameweek": 12,
+      "streak": 2
     },
     "8603104:204": {
       "entry": 8603104,
       "element": 204,
-      "gameweek": 11,
-      "lastGameweek": 11,
-      "streak": 3
+      "gameweek": 12,
+      "lastGameweek": 12,
+      "streak": 4
     },
     "8603104:565": {
       "entry": 8603104,
       "element": 565,
-      "gameweek": 11,
-      "lastGameweek": 11,
-      "streak": 3
+      "gameweek": 12,
+      "lastGameweek": 12,
+      "streak": 4
     },
     "8603104:173": {
       "entry": 8603104,
       "element": 173,
-      "gameweek": 11,
-      "lastGameweek": 11,
-      "streak": 3
+      "gameweek": 12,
+      "lastGameweek": 12,
+      "streak": 4
+    },
+    "1806004:496": {
+      "entry": 1806004,
+      "element": 496,
+      "gameweek": 12,
+      "lastGameweek": 12,
+      "streak": 1
+    },
+    "1806004:388": {
+      "entry": 1806004,
+      "element": 388,
+      "gameweek": 12,
+      "lastGameweek": 12,
+      "streak": 2
+    },
+    "1806004:68": {
+      "entry": 1806004,
+      "element": 68,
+      "gameweek": 12,
+      "lastGameweek": 12,
+      "streak": 1
+    },
+    "1806004:61": {
+      "entry": 1806004,
+      "element": 61,
+      "gameweek": 12,
+      "lastGameweek": 12,
+      "streak": 1
+    },
+    "2835044:496": {
+      "entry": 2835044,
+      "element": 496,
+      "gameweek": 12,
+      "lastGameweek": 12,
+      "streak": 2
+    },
+    "2835044:526": {
+      "entry": 2835044,
+      "element": 526,
+      "gameweek": 12,
+      "lastGameweek": 12,
+      "streak": 1
+    },
+    "2835044:8": {
+      "entry": 2835044,
+      "element": 8,
+      "gameweek": 12,
+      "lastGameweek": 12,
+      "streak": 1
+    },
+    "2835044:31": {
+      "entry": 2835044,
+      "element": 31,
+      "gameweek": 12,
+      "lastGameweek": 12,
+      "streak": 1
     },
     "3817379:385": {
       "entry": 3817379,
       "element": 385,
-      "gameweek": 11,
-      "lastGameweek": 11,
-      "streak": 3
+      "gameweek": 12,
+      "lastGameweek": 12,
+      "streak": 4
     },
-    "3817379:53": {
+    "3817379:399": {
       "entry": 3817379,
-      "element": 53,
-      "gameweek": 11,
-      "lastGameweek": 11,
+      "element": 399,
+      "gameweek": 12,
+      "lastGameweek": 12,
       "streak": 1
     },
     "3817379:499": {
       "entry": 3817379,
       "element": 499,
-      "gameweek": 11,
-      "lastGameweek": 11,
-      "streak": 11
+      "gameweek": 12,
+      "lastGameweek": 12,
+      "streak": 12
     },
     "3817379:94": {
       "entry": 3817379,
       "element": 94,
-      "gameweek": 11,
-      "lastGameweek": 11,
-      "streak": 2
-    },
-    "2703964:497": {
-      "entry": 2703964,
-      "element": 497,
-      "gameweek": 11,
-      "lastGameweek": 11,
-      "streak": 11
-    },
-    "2703964:449": {
-      "entry": 2703964,
-      "element": 449,
-      "gameweek": 11,
-      "lastGameweek": 11,
+      "gameweek": 12,
+      "lastGameweek": 12,
       "streak": 3
-    },
-    "2703964:277": {
-      "entry": 2703964,
-      "element": 277,
-      "gameweek": 11,
-      "lastGameweek": 11,
-      "streak": 6
-    },
-    "2703964:321": {
-      "entry": 2703964,
-      "element": 321,
-      "gameweek": 11,
-      "lastGameweek": 11,
-      "streak": 6
-    },
-    "2998340:497": {
-      "entry": 2998340,
-      "element": 497,
-      "gameweek": 11,
-      "lastGameweek": 11,
-      "streak": 6
-    },
-    "2998340:8": {
-      "entry": 2998340,
-      "element": 8,
-      "gameweek": 11,
-      "lastGameweek": 11,
-      "streak": 1
-    },
-    "2998340:249": {
-      "entry": 2998340,
-      "element": 249,
-      "gameweek": 11,
-      "lastGameweek": 11,
-      "streak": 1
-    },
-    "2998340:88": {
-      "entry": 2998340,
-      "element": 88,
-      "gameweek": 11,
-      "lastGameweek": 11,
-      "streak": 2
-    },
-    "986200:572": {
-      "entry": 986200,
-      "element": 572,
-      "gameweek": 11,
-      "lastGameweek": 11,
-      "streak": 2
-    },
-    "986200:53": {
-      "entry": 986200,
-      "element": 53,
-      "gameweek": 11,
-      "lastGameweek": 11,
-      "streak": 3
-    },
-    "986200:449": {
-      "entry": 986200,
-      "element": 449,
-      "gameweek": 11,
-      "lastGameweek": 11,
-      "streak": 1
-    },
-    "986200:173": {
-      "entry": 986200,
-      "element": 173,
-      "gameweek": 11,
-      "lastGameweek": 11,
-      "streak": 8
-    },
-    "1806004:301": {
-      "entry": 1806004,
-      "element": 301,
-      "gameweek": 11,
-      "lastGameweek": 11,
-      "streak": 11
-    },
-    "1806004:388": {
-      "entry": 1806004,
-      "element": 388,
-      "gameweek": 11,
-      "lastGameweek": 11,
-      "streak": 1
-    },
-    "1806004:323": {
-      "entry": 1806004,
-      "element": 323,
-      "gameweek": 11,
-      "lastGameweek": 11,
-      "streak": 11
-    },
-    "1806004:176": {
-      "entry": 1806004,
-      "element": 176,
-      "gameweek": 11,
-      "lastGameweek": 11,
-      "streak": 2
     },
     "8263543:110": {
       "entry": 8263543,
       "element": 110,
-      "gameweek": 11,
-      "lastGameweek": 11,
-      "streak": 5
+      "gameweek": 12,
+      "lastGameweek": 12,
+      "streak": 6
     },
     "8263543:286": {
       "entry": 8263543,
       "element": 286,
-      "gameweek": 11,
-      "lastGameweek": 11,
-      "streak": 2
+      "gameweek": 12,
+      "lastGameweek": 12,
+      "streak": 3
     },
-    "8263543:332": {
+    "8263543:233": {
       "entry": 8263543,
-      "element": 332,
-      "gameweek": 11,
-      "lastGameweek": 11,
+      "element": 233,
+      "gameweek": 12,
+      "lastGameweek": 12,
       "streak": 1
     },
     "8263543:388": {
       "entry": 8263543,
       "element": 388,
-      "gameweek": 11,
-      "lastGameweek": 11,
+      "gameweek": 12,
+      "lastGameweek": 12,
+      "streak": 2
+    },
+    "2998340:497": {
+      "entry": 2998340,
+      "element": 497,
+      "gameweek": 12,
+      "lastGameweek": 12,
+      "streak": 7
+    },
+    "2998340:399": {
+      "entry": 2998340,
+      "element": 399,
+      "gameweek": 12,
+      "lastGameweek": 12,
       "streak": 1
+    },
+    "2998340:249": {
+      "entry": 2998340,
+      "element": 249,
+      "gameweek": 12,
+      "lastGameweek": 12,
+      "streak": 2
+    },
+    "2998340:88": {
+      "entry": 2998340,
+      "element": 88,
+      "gameweek": 12,
+      "lastGameweek": 12,
+      "streak": 3
     },
     "7295221:301": {
       "entry": 7295221,
       "element": 301,
-      "gameweek": 11,
-      "lastGameweek": 11,
-      "streak": 4
+      "gameweek": 12,
+      "lastGameweek": 12,
+      "streak": 5
     },
-    "7295221:286": {
+    "7295221:399": {
       "entry": 7295221,
-      "element": 286,
-      "gameweek": 11,
-      "lastGameweek": 11,
-      "streak": 3
+      "element": 399,
+      "gameweek": 12,
+      "lastGameweek": 12,
+      "streak": 1
     },
     "7295221:449": {
       "entry": 7295221,
       "element": 449,
-      "gameweek": 11,
-      "lastGameweek": 11,
-      "streak": 3
+      "gameweek": 12,
+      "lastGameweek": 12,
+      "streak": 4
     },
     "7295221:165": {
       "entry": 7295221,
       "element": 165,
-      "gameweek": 11,
-      "lastGameweek": 11,
-      "streak": 3
-    },
-    "1576257:497": {
-      "entry": 1576257,
-      "element": 497,
-      "gameweek": 11,
-      "lastGameweek": 11,
-      "streak": 9
-    },
-    "1576257:268": {
-      "entry": 1576257,
-      "element": 268,
-      "gameweek": 11,
-      "lastGameweek": 11,
-      "streak": 3
-    },
-    "1576257:259": {
-      "entry": 1576257,
-      "element": 259,
-      "gameweek": 11,
-      "lastGameweek": 11,
-      "streak": 5
-    },
-    "1576257:165": {
-      "entry": 1576257,
-      "element": 165,
-      "gameweek": 11,
-      "lastGameweek": 11,
+      "gameweek": 12,
+      "lastGameweek": 12,
       "streak": 4
     },
     "4414293:623": {
       "entry": 4414293,
       "element": 623,
-      "gameweek": 11,
-      "lastGameweek": 11,
-      "streak": 5
+      "gameweek": 12,
+      "lastGameweek": 12,
+      "streak": 6
     },
-    "4414293:427": {
+    "4414293:31": {
       "entry": 4414293,
-      "element": 427,
-      "gameweek": 11,
-      "lastGameweek": 11,
+      "element": 31,
+      "gameweek": 12,
+      "lastGameweek": 12,
       "streak": 1
     },
     "4414293:565": {
       "entry": 4414293,
       "element": 565,
-      "gameweek": 11,
-      "lastGameweek": 11,
-      "streak": 2
+      "gameweek": 12,
+      "lastGameweek": 12,
+      "streak": 3
     },
     "4414293:87": {
       "entry": 4414293,
       "element": 87,
-      "gameweek": 11,
-      "lastGameweek": 11,
-      "streak": 2
-    },
-    "2382016:497": {
-      "entry": 2382016,
-      "element": 497,
-      "gameweek": 11,
-      "lastGameweek": 11,
-      "streak": 11
-    },
-    "2382016:286": {
-      "entry": 2382016,
-      "element": 286,
-      "gameweek": 11,
-      "lastGameweek": 11,
-      "streak": 2
-    },
-    "2382016:8": {
-      "entry": 2382016,
-      "element": 8,
-      "gameweek": 11,
-      "lastGameweek": 11,
-      "streak": 2
-    },
-    "2382016:259": {
-      "entry": 2382016,
-      "element": 259,
-      "gameweek": 11,
-      "lastGameweek": 11,
-      "streak": 2
-    },
-    "2835044:496": {
-      "entry": 2835044,
-      "element": 496,
-      "gameweek": 11,
-      "lastGameweek": 11,
-      "streak": 1
-    },
-    "2835044:388": {
-      "entry": 2835044,
-      "element": 388,
-      "gameweek": 11,
-      "lastGameweek": 11,
-      "streak": 1
-    },
-    "2835044:452": {
-      "entry": 2835044,
-      "element": 452,
-      "gameweek": 11,
-      "lastGameweek": 11,
+      "gameweek": 12,
+      "lastGameweek": 12,
       "streak": 3
     },
-    "2835044:330": {
-      "entry": 2835044,
-      "element": 330,
-      "gameweek": 11,
-      "lastGameweek": 11,
+    "1576257:497": {
+      "entry": 1576257,
+      "element": 497,
+      "gameweek": 12,
+      "lastGameweek": 12,
+      "streak": 10
+    },
+    "1576257:391": {
+      "entry": 1576257,
+      "element": 391,
+      "gameweek": 12,
+      "lastGameweek": 12,
+      "streak": 1
+    },
+    "1576257:268": {
+      "entry": 1576257,
+      "element": 268,
+      "gameweek": 12,
+      "lastGameweek": 12,
+      "streak": 4
+    },
+    "1576257:259": {
+      "entry": 1576257,
+      "element": 259,
+      "gameweek": 12,
+      "lastGameweek": 12,
+      "streak": 6
+    },
+    "7300661:82": {
+      "entry": 7300661,
+      "element": 82,
+      "gameweek": 12,
+      "lastGameweek": 12,
+      "streak": 4
+    },
+    "7300661:53": {
+      "entry": 7300661,
+      "element": 53,
+      "gameweek": 12,
+      "lastGameweek": 12,
+      "streak": 2
+    },
+    "7300661:346": {
+      "entry": 7300661,
+      "element": 346,
+      "gameweek": 12,
+      "lastGameweek": 12,
+      "streak": 3
+    },
+    "7300661:229": {
+      "entry": 7300661,
+      "element": 229,
+      "gameweek": 12,
+      "lastGameweek": 12,
       "streak": 2
     },
     "7978863:497": {
       "entry": 7978863,
       "element": 497,
-      "gameweek": 11,
-      "lastGameweek": 11,
-      "streak": 11
+      "gameweek": 12,
+      "lastGameweek": 12,
+      "streak": 12
     },
     "7978863:98": {
       "entry": 7978863,
       "element": 98,
-      "gameweek": 11,
-      "lastGameweek": 11,
-      "streak": 4
+      "gameweek": 12,
+      "lastGameweek": 12,
+      "streak": 5
     },
     "7978863:282": {
       "entry": 7978863,
       "element": 282,
-      "gameweek": 11,
-      "lastGameweek": 11,
-      "streak": 2
+      "gameweek": 12,
+      "lastGameweek": 12,
+      "streak": 3
     },
     "7978863:469": {
       "entry": 7978863,
       "element": 469,
-      "gameweek": 11,
-      "lastGameweek": 11,
-      "streak": 2
+      "gameweek": 12,
+      "lastGameweek": 12,
+      "streak": 3
     },
     "4617748:572": {
       "entry": 4617748,
       "element": 572,
-      "gameweek": 11,
-      "lastGameweek": 11,
-      "streak": 5
+      "gameweek": 12,
+      "lastGameweek": 12,
+      "streak": 6
     },
-    "4617748:94": {
+    "4617748:399": {
       "entry": 4617748,
-      "element": 94,
-      "gameweek": 11,
-      "lastGameweek": 11,
-      "streak": 3
+      "element": 399,
+      "gameweek": 12,
+      "lastGameweek": 12,
+      "streak": 1
     },
     "4617748:279": {
       "entry": 4617748,
       "element": 279,
-      "gameweek": 11,
-      "lastGameweek": 11,
-      "streak": 5
+      "gameweek": 12,
+      "lastGameweek": 12,
+      "streak": 6
     },
     "4617748:167": {
       "entry": 4617748,
       "element": 167,
-      "gameweek": 11,
-      "lastGameweek": 11,
-      "streak": 7
+      "gameweek": 12,
+      "lastGameweek": 12,
+      "streak": 8
     },
-    "7300661:82": {
-      "entry": 7300661,
-      "element": 82,
-      "gameweek": 11,
-      "lastGameweek": 11,
-      "streak": 3
-    },
-    "7300661:53": {
-      "entry": 7300661,
-      "element": 53,
-      "gameweek": 11,
-      "lastGameweek": 11,
+    "1895411:109": {
+      "entry": 1895411,
+      "element": 109,
+      "gameweek": 12,
+      "lastGameweek": 12,
       "streak": 1
     },
-    "7300661:346": {
-      "entry": 7300661,
-      "element": 346,
-      "gameweek": 11,
-      "lastGameweek": 11,
-      "streak": 2
-    },
-    "7300661:229": {
-      "entry": 7300661,
-      "element": 229,
-      "gameweek": 11,
-      "lastGameweek": 11,
-      "streak": 1
-    },
-    "1895411:572": {
+    "1895411:154": {
       "entry": 1895411,
-      "element": 572,
-      "gameweek": 11,
-      "lastGameweek": 11,
-      "streak": 2
-    },
-    "1895411:367": {
-      "entry": 1895411,
-      "element": 367,
-      "gameweek": 11,
-      "lastGameweek": 11,
+      "element": 154,
+      "gameweek": 12,
+      "lastGameweek": 12,
       "streak": 1
     },
     "1895411:87": {
       "entry": 1895411,
       "element": 87,
-      "gameweek": 11,
-      "lastGameweek": 11,
+      "gameweek": 12,
+      "lastGameweek": 12,
+      "streak": 2
+    },
+    "1895411:367": {
+      "entry": 1895411,
+      "element": 367,
+      "gameweek": 12,
+      "lastGameweek": 12,
+      "streak": 2
+    },
+    "2382016:497": {
+      "entry": 2382016,
+      "element": 497,
+      "gameweek": 12,
+      "lastGameweek": 12,
+      "streak": 12
+    },
+    "2382016:411": {
+      "entry": 2382016,
+      "element": 411,
+      "gameweek": 12,
+      "lastGameweek": 12,
       "streak": 1
     },
-    "1895411:286": {
-      "entry": 1895411,
-      "element": 286,
-      "gameweek": 11,
-      "lastGameweek": 11,
-      "streak": 4
+    "2382016:388": {
+      "entry": 2382016,
+      "element": 388,
+      "gameweek": 12,
+      "lastGameweek": 12,
+      "streak": 1
     },
-    "5166210:226": {
+    "2382016:259": {
+      "entry": 2382016,
+      "element": 259,
+      "gameweek": 12,
+      "lastGameweek": 12,
+      "streak": 3
+    },
+    "5741115:58": {
+      "entry": 5741115,
+      "element": 58,
+      "gameweek": 12,
+      "lastGameweek": 12,
+      "streak": 1
+    },
+    "5741115:45": {
+      "entry": 5741115,
+      "element": 45,
+      "gameweek": 12,
+      "lastGameweek": 12,
+      "streak": 1
+    },
+    "5741115:399": {
+      "entry": 5741115,
+      "element": 399,
+      "gameweek": 12,
+      "lastGameweek": 12,
+      "streak": 1
+    },
+    "5741115:173": {
+      "entry": 5741115,
+      "element": 173,
+      "gameweek": 12,
+      "lastGameweek": 12,
+      "streak": 1
+    },
+    "5166210:1": {
       "entry": 5166210,
-      "element": 226,
-      "gameweek": 11,
-      "lastGameweek": 11,
-      "streak": 2
+      "element": 1,
+      "gameweek": 12,
+      "lastGameweek": 12,
+      "streak": 1
     },
     "5166210:236": {
       "entry": 5166210,
       "element": 236,
-      "gameweek": 11,
-      "lastGameweek": 11,
-      "streak": 2
+      "gameweek": 12,
+      "lastGameweek": 12,
+      "streak": 3
     },
-    "5166210:88": {
+    "5166210:249": {
       "entry": 5166210,
-      "element": 88,
-      "gameweek": 11,
-      "lastGameweek": 11,
-      "streak": 2
+      "element": 249,
+      "gameweek": 12,
+      "lastGameweek": 12,
+      "streak": 1
     },
     "5166210:53": {
       "entry": 5166210,
       "element": 53,
-      "gameweek": 11,
-      "lastGameweek": 11,
-      "streak": 2
-    },
-    "7896652:496": {
-      "entry": 7896652,
-      "element": 496,
-      "gameweek": 11,
-      "lastGameweek": 11,
-      "streak": 11
-    },
-    "7896652:165": {
-      "entry": 7896652,
-      "element": 165,
-      "gameweek": 11,
-      "lastGameweek": 11,
-      "streak": 4
-    },
-    "7896652:427": {
-      "entry": 7896652,
-      "element": 427,
-      "gameweek": 11,
-      "lastGameweek": 11,
-      "streak": 5
-    },
-    "7896652:101": {
-      "entry": 7896652,
-      "element": 101,
-      "gameweek": 11,
-      "lastGameweek": 11,
-      "streak": 5
+      "gameweek": 12,
+      "lastGameweek": 12,
+      "streak": 3
     },
     "7942521:496": {
       "entry": 7942521,
       "element": 496,
-      "gameweek": 11,
-      "lastGameweek": 11,
-      "streak": 10
+      "gameweek": 12,
+      "lastGameweek": 12,
+      "streak": 11
     },
     "7942521:8": {
       "entry": 7942521,
       "element": 8,
-      "gameweek": 11,
-      "lastGameweek": 11,
-      "streak": 2
+      "gameweek": 12,
+      "lastGameweek": 12,
+      "streak": 3
     },
     "7942521:346": {
       "entry": 7942521,
       "element": 346,
-      "gameweek": 11,
-      "lastGameweek": 11,
-      "streak": 3
+      "gameweek": 12,
+      "lastGameweek": 12,
+      "streak": 4
     },
     "7942521:112": {
       "entry": 7942521,
       "element": 112,
-      "gameweek": 11,
-      "lastGameweek": 11,
-      "streak": 3
-    },
-    "8281881:496": {
-      "entry": 8281881,
-      "element": 496,
-      "gameweek": 11,
-      "lastGameweek": 11,
-      "streak": 6
-    },
-    "8281881:15": {
-      "entry": 8281881,
-      "element": 15,
-      "gameweek": 11,
-      "lastGameweek": 11,
-      "streak": 1
-    },
-    "8281881:10": {
-      "entry": 8281881,
-      "element": 10,
-      "gameweek": 11,
-      "lastGameweek": 11,
-      "streak": 1
-    },
-    "8281881:280": {
-      "entry": 8281881,
-      "element": 280,
-      "gameweek": 11,
-      "lastGameweek": 11,
-      "streak": 1
-    },
-    "3081624:110": {
-      "entry": 3081624,
-      "element": 110,
-      "gameweek": 11,
-      "lastGameweek": 11,
-      "streak": 11
-    },
-    "3081624:6": {
-      "entry": 3081624,
-      "element": 6,
-      "gameweek": 11,
-      "lastGameweek": 11,
-      "streak": 2
-    },
-    "3081624:165": {
-      "entry": 3081624,
-      "element": 165,
-      "gameweek": 11,
-      "lastGameweek": 11,
+      "gameweek": 12,
+      "lastGameweek": 12,
       "streak": 4
     },
-    "3081624:60": {
-      "entry": 3081624,
-      "element": 60,
-      "gameweek": 11,
-      "lastGameweek": 11,
-      "streak": 3
+    "7896652:496": {
+      "entry": 7896652,
+      "element": 496,
+      "gameweek": 12,
+      "lastGameweek": 12,
+      "streak": 12
     },
-    "1814199:497": {
-      "entry": 1814199,
-      "element": 497,
-      "gameweek": 11,
-      "lastGameweek": 11,
-      "streak": 10
-    },
-    "1814199:449": {
-      "entry": 1814199,
-      "element": 449,
-      "gameweek": 11,
-      "lastGameweek": 11,
-      "streak": 2
-    },
-    "1814199:469": {
-      "entry": 1814199,
-      "element": 469,
-      "gameweek": 11,
-      "lastGameweek": 11,
-      "streak": 2
-    },
-    "1814199:68": {
-      "entry": 1814199,
-      "element": 68,
-      "gameweek": 11,
-      "lastGameweek": 11,
-      "streak": 2
-    },
-    "6717668:109": {
-      "entry": 6717668,
-      "element": 109,
-      "gameweek": 11,
-      "lastGameweek": 11,
-      "streak": 8
-    },
-    "6717668:51": {
-      "entry": 6717668,
-      "element": 51,
-      "gameweek": 11,
-      "lastGameweek": 11,
-      "streak": 6
-    },
-    "6717668:423": {
-      "entry": 6717668,
-      "element": 423,
-      "gameweek": 11,
-      "lastGameweek": 11,
-      "streak": 5
-    },
-    "6717668:605": {
-      "entry": 6717668,
-      "element": 605,
-      "gameweek": 11,
-      "lastGameweek": 11,
+    "7896652:229": {
+      "entry": 7896652,
+      "element": 229,
+      "gameweek": 12,
+      "lastGameweek": 12,
       "streak": 1
+    },
+    "7896652:399": {
+      "entry": 7896652,
+      "element": 399,
+      "gameweek": 12,
+      "lastGameweek": 12,
+      "streak": 1
+    },
+    "7896652:165": {
+      "entry": 7896652,
+      "element": 165,
+      "gameweek": 12,
+      "lastGameweek": 12,
+      "streak": 5
     },
     "6712985:412": {
       "entry": 6712985,
       "element": 412,
-      "gameweek": 11,
-      "lastGameweek": 11,
-      "streak": 2
-    },
-    "6712985:229": {
-      "entry": 6712985,
-      "element": 229,
-      "gameweek": 11,
-      "lastGameweek": 11,
-      "streak": 3
-    },
-    "6712985:565": {
-      "entry": 6712985,
-      "element": 565,
-      "gameweek": 11,
-      "lastGameweek": 11,
+      "gameweek": 12,
+      "lastGameweek": 12,
       "streak": 3
     },
     "6712985:254": {
       "entry": 6712985,
       "element": 254,
-      "gameweek": 11,
-      "lastGameweek": 11,
+      "gameweek": 12,
+      "lastGameweek": 12,
+      "streak": 12
+    },
+    "6712985:565": {
+      "entry": 6712985,
+      "element": 565,
+      "gameweek": 12,
+      "lastGameweek": 12,
+      "streak": 4
+    },
+    "6712985:229": {
+      "entry": 6712985,
+      "element": 229,
+      "gameweek": 12,
+      "lastGameweek": 12,
+      "streak": 4
+    },
+    "8281881:496": {
+      "entry": 8281881,
+      "element": 496,
+      "gameweek": 12,
+      "lastGameweek": 12,
+      "streak": 7
+    },
+    "8281881:15": {
+      "entry": 8281881,
+      "element": 15,
+      "gameweek": 12,
+      "lastGameweek": 12,
+      "streak": 2
+    },
+    "8281881:334": {
+      "entry": 8281881,
+      "element": 334,
+      "gameweek": 12,
+      "lastGameweek": 12,
+      "streak": 1
+    },
+    "8281881:280": {
+      "entry": 8281881,
+      "element": 280,
+      "gameweek": 12,
+      "lastGameweek": 12,
+      "streak": 2
+    },
+    "6717668:109": {
+      "entry": 6717668,
+      "element": 109,
+      "gameweek": 12,
+      "lastGameweek": 12,
+      "streak": 9
+    },
+    "6717668:51": {
+      "entry": 6717668,
+      "element": 51,
+      "gameweek": 12,
+      "lastGameweek": 12,
+      "streak": 7
+    },
+    "6717668:116": {
+      "entry": 6717668,
+      "element": 116,
+      "gameweek": 12,
+      "lastGameweek": 12,
+      "streak": 1
+    },
+    "6717668:605": {
+      "entry": 6717668,
+      "element": 605,
+      "gameweek": 12,
+      "lastGameweek": 12,
+      "streak": 2
+    },
+    "3081624:110": {
+      "entry": 3081624,
+      "element": 110,
+      "gameweek": 12,
+      "lastGameweek": 12,
+      "streak": 12
+    },
+    "3081624:399": {
+      "entry": 3081624,
+      "element": 399,
+      "gameweek": 12,
+      "lastGameweek": 12,
+      "streak": 1
+    },
+    "3081624:165": {
+      "entry": 3081624,
+      "element": 165,
+      "gameweek": 12,
+      "lastGameweek": 12,
+      "streak": 5
+    },
+    "3081624:6": {
+      "entry": 3081624,
+      "element": 6,
+      "gameweek": 12,
+      "lastGameweek": 12,
+      "streak": 3
+    },
+    "7697961:496": {
+      "entry": 7697961,
+      "element": 496,
+      "gameweek": 12,
+      "lastGameweek": 12,
+      "streak": 3
+    },
+    "7697961:116": {
+      "entry": 7697961,
+      "element": 116,
+      "gameweek": 12,
+      "lastGameweek": 12,
+      "streak": 1
+    },
+    "7697961:277": {
+      "entry": 7697961,
+      "element": 277,
+      "gameweek": 12,
+      "lastGameweek": 12,
+      "streak": 3
+    },
+    "7697961:101": {
+      "entry": 7697961,
+      "element": 101,
+      "gameweek": 12,
+      "lastGameweek": 12,
+      "streak": 1
+    },
+    "1814199:497": {
+      "entry": 1814199,
+      "element": 497,
+      "gameweek": 12,
+      "lastGameweek": 12,
       "streak": 11
     },
-    "3113940:82": {
+    "1814199:449": {
+      "entry": 1814199,
+      "element": 449,
+      "gameweek": 12,
+      "lastGameweek": 12,
+      "streak": 3
+    },
+    "1814199:469": {
+      "entry": 1814199,
+      "element": 469,
+      "gameweek": 12,
+      "lastGameweek": 12,
+      "streak": 3
+    },
+    "1814199:68": {
+      "entry": 1814199,
+      "element": 68,
+      "gameweek": 12,
+      "lastGameweek": 12,
+      "streak": 3
+    },
+    "3113940:226": {
       "entry": 3113940,
-      "element": 82,
-      "gameweek": 11,
-      "lastGameweek": 11,
+      "element": 226,
+      "gameweek": 12,
+      "lastGameweek": 12,
       "streak": 1
     },
     "3113940:223": {
       "entry": 3113940,
       "element": 223,
-      "gameweek": 11,
-      "lastGameweek": 11,
-      "streak": 2
+      "gameweek": 12,
+      "lastGameweek": 12,
+      "streak": 3
     },
     "3113940:272": {
       "entry": 3113940,
       "element": 272,
-      "gameweek": 11,
-      "lastGameweek": 11,
-      "streak": 11
+      "gameweek": 12,
+      "lastGameweek": 12,
+      "streak": 12
     },
-    "3113940:257": {
+    "3113940:399": {
       "entry": 3113940,
-      "element": 257,
-      "gameweek": 11,
-      "lastGameweek": 11,
+      "element": 399,
+      "gameweek": 12,
+      "lastGameweek": 12,
       "streak": 1
+    },
+    "8679852:58": {
+      "entry": 8679852,
+      "element": 58,
+      "gameweek": 12,
+      "lastGameweek": 12,
+      "streak": 10
+    },
+    "8679852:649": {
+      "entry": 8679852,
+      "element": 649,
+      "gameweek": 12,
+      "lastGameweek": 12,
+      "streak": 5
+    },
+    "8679852:605": {
+      "entry": 8679852,
+      "element": 605,
+      "gameweek": 12,
+      "lastGameweek": 12,
+      "streak": 3
+    },
+    "8679852:321": {
+      "entry": 8679852,
+      "element": 321,
+      "gameweek": 12,
+      "lastGameweek": 12,
+      "streak": 10
     },
     "8039556:109": {
       "entry": 8039556,
       "element": 109,
-      "gameweek": 11,
-      "lastGameweek": 11,
-      "streak": 2
+      "gameweek": 12,
+      "lastGameweek": 12,
+      "streak": 3
     },
     "8039556:229": {
       "entry": 8039556,
       "element": 229,
-      "gameweek": 11,
-      "lastGameweek": 11,
-      "streak": 2
+      "gameweek": 12,
+      "lastGameweek": 12,
+      "streak": 3
     },
-    "8039556:40": {
+    "8039556:13": {
       "entry": 8039556,
-      "element": 40,
-      "gameweek": 11,
-      "lastGameweek": 11,
-      "streak": 2
+      "element": 13,
+      "gameweek": 12,
+      "lastGameweek": 12,
+      "streak": 1
     },
     "8039556:106": {
       "entry": 8039556,
       "element": 106,
-      "gameweek": 11,
-      "lastGameweek": 11,
-      "streak": 2
-    },
-    "7697961:496": {
-      "entry": 7697961,
-      "element": 496,
-      "gameweek": 11,
-      "lastGameweek": 11,
-      "streak": 2
-    },
-    "7697961:480": {
-      "entry": 7697961,
-      "element": 480,
-      "gameweek": 11,
-      "lastGameweek": 11,
-      "streak": 2
-    },
-    "7697961:277": {
-      "entry": 7697961,
-      "element": 277,
-      "gameweek": 11,
-      "lastGameweek": 11,
-      "streak": 2
-    },
-    "7697961:469": {
-      "entry": 7697961,
-      "element": 469,
-      "gameweek": 11,
-      "lastGameweek": 11,
+      "gameweek": 12,
+      "lastGameweek": 12,
       "streak": 3
+    },
+    "2385082:57": {
+      "entry": 2385082,
+      "element": 57,
+      "gameweek": 12,
+      "lastGameweek": 12,
+      "streak": 8
+    },
+    "2385082:390": {
+      "entry": 2385082,
+      "element": 390,
+      "gameweek": 12,
+      "lastGameweek": 12,
+      "streak": 2
+    },
+    "2385082:254": {
+      "entry": 2385082,
+      "element": 254,
+      "gameweek": 12,
+      "lastGameweek": 12,
+      "streak": 9
+    },
+    "2385082:272": {
+      "entry": 2385082,
+      "element": 272,
+      "gameweek": 12,
+      "lastGameweek": 12,
+      "streak": 12
+    },
+    "6085721:1": {
+      "entry": 6085721,
+      "element": 1,
+      "gameweek": 12,
+      "lastGameweek": 12,
+      "streak": 1
+    },
+    "6085721:499": {
+      "entry": 6085721,
+      "element": 499,
+      "gameweek": 12,
+      "lastGameweek": 12,
+      "streak": 1
+    },
+    "6085721:320": {
+      "entry": 6085721,
+      "element": 320,
+      "gameweek": 12,
+      "lastGameweek": 12,
+      "streak": 4
+    },
+    "6085721:323": {
+      "entry": 6085721,
+      "element": 323,
+      "gameweek": 12,
+      "lastGameweek": 12,
+      "streak": 10
     },
     "1296714:301": {
       "entry": 1296714,
       "element": 301,
-      "gameweek": 11,
-      "lastGameweek": 11,
-      "streak": 11
+      "gameweek": 12,
+      "lastGameweek": 12,
+      "streak": 12
     },
-    "1296714:12": {
+    "1296714:399": {
       "entry": 1296714,
-      "element": 12,
-      "gameweek": 11,
-      "lastGameweek": 11,
-      "streak": 4
+      "element": 399,
+      "gameweek": 12,
+      "lastGameweek": 12,
+      "streak": 1
     },
-    "1296714:106": {
+    "1296714:502": {
       "entry": 1296714,
-      "element": 106,
-      "gameweek": 11,
-      "lastGameweek": 11,
+      "element": 502,
+      "gameweek": 12,
+      "lastGameweek": 12,
       "streak": 1
     },
     "1296714:388": {
       "entry": 1296714,
       "element": 388,
-      "gameweek": 11,
-      "lastGameweek": 11,
-      "streak": 6
-    },
-    "2385082:57": {
-      "entry": 2385082,
-      "element": 57,
-      "gameweek": 11,
-      "lastGameweek": 11,
+      "gameweek": 12,
+      "lastGameweek": 12,
       "streak": 7
-    },
-    "2385082:390": {
-      "entry": 2385082,
-      "element": 390,
-      "gameweek": 11,
-      "lastGameweek": 11,
-      "streak": 1
-    },
-    "2385082:254": {
-      "entry": 2385082,
-      "element": 254,
-      "gameweek": 11,
-      "lastGameweek": 11,
-      "streak": 8
-    },
-    "2385082:272": {
-      "entry": 2385082,
-      "element": 272,
-      "gameweek": 11,
-      "lastGameweek": 11,
-      "streak": 11
-    },
-    "6085721:109": {
-      "entry": 6085721,
-      "element": 109,
-      "gameweek": 11,
-      "lastGameweek": 11,
-      "streak": 11
-    },
-    "6085721:175": {
-      "entry": 6085721,
-      "element": 175,
-      "gameweek": 11,
-      "lastGameweek": 11,
-      "streak": 3
-    },
-    "6085721:320": {
-      "entry": 6085721,
-      "element": 320,
-      "gameweek": 11,
-      "lastGameweek": 11,
-      "streak": 3
-    },
-    "6085721:323": {
-      "entry": 6085721,
-      "element": 323,
-      "gameweek": 11,
-      "lastGameweek": 11,
-      "streak": 9
-    },
-    "8679852:58": {
-      "entry": 8679852,
-      "element": 58,
-      "gameweek": 11,
-      "lastGameweek": 11,
-      "streak": 9
-    },
-    "8679852:649": {
-      "entry": 8679852,
-      "element": 649,
-      "gameweek": 11,
-      "lastGameweek": 11,
-      "streak": 4
-    },
-    "8679852:605": {
-      "entry": 8679852,
-      "element": 605,
-      "gameweek": 11,
-      "lastGameweek": 11,
-      "streak": 2
-    },
-    "8679852:321": {
-      "entry": 8679852,
-      "element": 321,
-      "gameweek": 11,
-      "lastGameweek": 11,
-      "streak": 9
-    },
-    "4503546:300": {
-      "entry": 4503546,
-      "element": 300,
-      "gameweek": 11,
-      "lastGameweek": 11,
-      "streak": 11
-    },
-    "4503546:423": {
-      "entry": 4503546,
-      "element": 423,
-      "gameweek": 11,
-      "lastGameweek": 11,
-      "streak": 6
-    },
-    "4503546:208": {
-      "entry": 4503546,
-      "element": 208,
-      "gameweek": 11,
-      "lastGameweek": 11,
-      "streak": 3
-    },
-    "4503546:165": {
-      "entry": 4503546,
-      "element": 165,
-      "gameweek": 11,
-      "lastGameweek": 11,
-      "streak": 1
     },
     "8921770:250": {
       "entry": 8921770,
       "element": 250,
-      "gameweek": 11,
-      "lastGameweek": 11,
-      "streak": 10
+      "gameweek": 12,
+      "lastGameweek": 12,
+      "streak": 11
+    },
+    "8921770:229": {
+      "entry": 8921770,
+      "element": 229,
+      "gameweek": 12,
+      "lastGameweek": 12,
+      "streak": 1
     },
     "8921770:397": {
       "entry": 8921770,
       "element": 397,
-      "gameweek": 11,
-      "lastGameweek": 11,
-      "streak": 4
+      "gameweek": 12,
+      "lastGameweek": 12,
+      "streak": 5
     },
     "8921770:165": {
       "entry": 8921770,
       "element": 165,
-      "gameweek": 11,
-      "lastGameweek": 11,
-      "streak": 4
+      "gameweek": 12,
+      "lastGameweek": 12,
+      "streak": 5
     },
-    "8921770:305": {
-      "entry": 8921770,
-      "element": 305,
-      "gameweek": 11,
-      "lastGameweek": 11,
-      "streak": 2
+    "4503546:300": {
+      "entry": 4503546,
+      "element": 300,
+      "gameweek": 12,
+      "lastGameweek": 12,
+      "streak": 12
+    },
+    "4503546:447": {
+      "entry": 4503546,
+      "element": 447,
+      "gameweek": 12,
+      "lastGameweek": 12,
+      "streak": 1
+    },
+    "4503546:203": {
+      "entry": 4503546,
+      "element": 203,
+      "gameweek": 12,
+      "lastGameweek": 12,
+      "streak": 1
+    },
+    "4503546:208": {
+      "entry": 4503546,
+      "element": 208,
+      "gameweek": 12,
+      "lastGameweek": 12,
+      "streak": 4
     },
     "6291766:111": {
       "entry": 6291766,
       "element": 111,
-      "gameweek": 11,
-      "lastGameweek": 11,
-      "streak": 11
-    },
-    "6291766:559": {
-      "entry": 6291766,
-      "element": 559,
-      "gameweek": 11,
-      "lastGameweek": 11,
-      "streak": 11
+      "gameweek": 12,
+      "lastGameweek": 12,
+      "streak": 12
     },
     "6291766:397": {
       "entry": 6291766,
       "element": 397,
-      "gameweek": 11,
-      "lastGameweek": 11,
+      "gameweek": 12,
+      "lastGameweek": 12,
+      "streak": 2
+    },
+    "6291766:13": {
+      "entry": 6291766,
+      "element": 13,
+      "gameweek": 12,
+      "lastGameweek": 12,
       "streak": 1
     },
     "6291766:106": {
       "entry": 6291766,
       "element": 106,
-      "gameweek": 11,
-      "lastGameweek": 11,
-      "streak": 1
+      "gameweek": 12,
+      "lastGameweek": 12,
+      "streak": 2
     }
   }
 }
