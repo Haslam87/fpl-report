@@ -684,6 +684,26 @@ function stdDev(values) {
   return Math.sqrt(variance);
 }
 
+// Most points over the last few gameweeks (default 5) — who's in form right
+// now, as opposed to the season total. Only managers who played every
+// gameweek in the window count, so a late joiner isn't ranked on a partial
+// run. Needs a full window of gameweeks to say anything.
+const FORM_WINDOW = 5;
+
+function inForm(managers, gw, size = 3) {
+  if (gw < FORM_WINDOW) return null;
+  const weeks = Array.from({ length: FORM_WINDOW }, (_, i) => gw - FORM_WINDOW + 1 + i);
+  const rows = managers
+    .map((m) => {
+      const byEvent = new Map((m.seasonHistory || []).map((h) => [h.event, h.points]));
+      if (!weeks.every((w) => byEvent.has(w))) return null;
+      return { m, points: weeks.reduce((sum, w) => sum + byEvent.get(w), 0) };
+    })
+    .filter(Boolean)
+    .sort((a, b) => b.points - a.points);
+  return rows.length > 0 ? { weeks: FORM_WINDOW, rows: rows.slice(0, size) } : null;
+}
+
 // Lowest week-to-week variance in gameweek score across the season so far.
 function mostConsistent(managers) {
   const candidates = managers
@@ -780,7 +800,7 @@ function theWall(managers, elementLiveStats) {
   return { value: max, winners: winners.map((s) => s.m) };
 }
 
-function computeInsights(managers, elementLivePoints, baselineStandings, rankHistory, benchWarmerStreaks, elementLiveStats) {
+function computeInsights(managers, elementLivePoints, baselineStandings, rankHistory, benchWarmerStreaks, elementLiveStats, gw) {
   const motw = managerOfTheWeek(managers);
   const avg = averagePoints(managers);
   return {
@@ -808,6 +828,7 @@ function computeInsights(managers, elementLivePoints, baselineStandings, rankHis
     freeHitRegret: freeHitRegret(managers, avg),
     rankStreaks: rankStreaks(managers, rankHistory),
     mostConsistent: mostConsistent(managers),
+    inForm: inForm(managers, gw),
     benchWarmer: longestSufferingBenchWarmer(benchWarmerStreaks, managers),
     playerOfTheWeek: playerOfTheWeek(managers, elementLiveStats),
     theWall: theWall(managers, elementLiveStats),
@@ -881,6 +902,7 @@ function buildBlocks({ leagueName, gw, insights, elementInfo, managerCount, mapp
     freeHitRegret,
     rankStreaks,
     mostConsistent,
+    inForm,
     benchWarmer,
     playerOfTheWeek,
     theWall,
@@ -969,6 +991,11 @@ function buildBlocks({ leagueName, gw, insights, elementInfo, managerCount, mapp
   }
   if (mostConsistent) {
     rankLines.push(`:scales: *Most Consistent:* ${mentionList(mostConsistent.winners.map((c) => c.m), mapping)} — scores within ±${mostConsistent.value.toFixed(1)}pts of their average all season`);
+  }
+  if (inForm) {
+    rankLines.push(
+      `:fire: *In Form (last ${inForm.weeks} GWs):* ` + inForm.rows.map((r) => `${mention(r.m, mapping)} ${r.points}pts`).join(' · ')
+    );
   }
   group(rankLines);
 
@@ -1120,7 +1147,8 @@ async function main() {
     baseline?.standings ?? null,
     rankHistory,
     benchWarmerStreaks,
-    elementLiveStats
+    elementLiveStats,
+    gw
   );
   const blocks = buildBlocks({ leagueName, gw, insights, elementInfo, managerCount: managers.length, mapping });
 
