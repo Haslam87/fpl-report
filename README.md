@@ -61,6 +61,8 @@ captained/owned, most transferred in/out, plus:
 - **Hit Regret** — took a transfer hit and still scored below the league average
 - **On the Rise / In Freefall** — longest current streak of consecutive weeks climbing/falling in rank
 - **Most Consistent** — lowest week-to-week variance in score across the season
+- **In Form** — the three managers with the most points over the last five gameweeks
+  (only managers who played all five; silent until GW5)
 - **Longest-Suffering Bench Warmer** — player who's sat unused on the same manager's bench for the most consecutive weeks
 
 Several of these need multiple gameweeks of history to say anything (streaks,
