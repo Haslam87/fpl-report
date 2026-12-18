@@ -22,10 +22,11 @@ const USER_AGENT = 'Mozilla/5.0 (compatible; fpl-report/1.0; +https://github.com
 // ---------------------------------------------------------------------------
 
 function parseArgs(argv) {
-  const args = { post: false, dryRun: false, gw: null, listManagers: false, force: false, theme: null };
+  const args = { post: false, dryRun: false, gw: null, listManagers: false, force: false, theme: null, intro: null };
   for (const raw of argv) {
     if (raw === '--post') args.post = true;
     else if (raw.startsWith('--theme=')) args.theme = raw.slice('--theme='.length);
+    else if (raw.startsWith('--intro=')) args.intro = raw.slice('--intro='.length);
     else if (raw === '--force') args.force = true;
     else if (raw === '--dry-run') args.dryRun = true;
     else if (raw === '--list-managers') args.listManagers = true;
@@ -1068,6 +1069,16 @@ const THEMES = {
   },
 };
 
+// Puts a short intro section straight after the header block.
+function withIntro(blocks, text) {
+  const out = [...blocks];
+  out.splice(out.findIndex((b) => b.type === 'header') + 1, 0, {
+    type: 'section',
+    text: { type: 'mrkdwn', text },
+  });
+  return out;
+}
+
 function applyTheme(blocks, themeName, ctx) {
   const theme = THEMES[themeName];
   if (!theme) {
@@ -1082,10 +1093,10 @@ function applyTheme(blocks, themeName, ctx) {
     }
     return b;
   });
-  const section = (text) => ({ type: 'section', text: { type: 'mrkdwn', text } });
-  themed.splice(themed.findIndex((b) => b.type === 'header') + 1, 0, section(theme.intro));
-  themed.push({ type: 'divider' }, section(`_${theme.footer}_`));
-  return themed;
+  // A hand-written intro (--intro) takes the place of the theme's stock line.
+  const withBlurb = withIntro(themed, ctx.intro ?? theme.intro);
+  withBlurb.push({ type: 'divider' }, { type: 'section', text: { type: 'mrkdwn', text: `_${theme.footer}_` } });
+  return withBlurb;
 }
 
 // The one-shot request file. Absent means "no theme"; a malformed one is a
@@ -1227,7 +1238,14 @@ async function main() {
   const requestedTheme = await readThemeRequest();
   const themeName = args.theme ?? requestedTheme;
   const plainBlocks = buildBlocks({ leagueName, gw, insights, elementInfo, managerCount: managers.length, mapping });
-  const blocks = themeName ? applyTheme(plainBlocks, themeName, { gw, leagueName }) : plainBlocks;
+  // --intro is a hand-written blurb for the top of the post (escaped, since
+  // it's free text going into Slack markup).
+  const intro = args.intro ? escapeMrkdwn(args.intro) : null;
+  const blocks = themeName
+    ? applyTheme(plainBlocks, themeName, { gw, leagueName, intro })
+    : intro
+      ? withIntro(plainBlocks, intro)
+      : plainBlocks;
   if (themeName) console.error(`Using theme "${themeName}"`);
 
   console.log(blocksToText(blocks));

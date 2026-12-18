@@ -79,6 +79,9 @@ logic are unchanged.
 node fpl-report.js --gw=15 --theme=christmas --dry-run   # preview
 ```
 
+`--intro="..."` (or the **intro** box on a manual workflow run) replaces the top
+line with a hand-written blurb, themed or not.
+
 To theme just the *next* report, commit `data/next-report-theme.json`:
 
 ```json
