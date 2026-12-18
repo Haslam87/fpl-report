@@ -22,9 +22,11 @@ const USER_AGENT = 'Mozilla/5.0 (compatible; fpl-report/1.0; +https://github.com
 // ---------------------------------------------------------------------------
 
 function parseArgs(argv) {
-  const args = { post: false, dryRun: false, gw: null, listManagers: false, force: false };
+  const args = { post: false, dryRun: false, gw: null, listManagers: false, force: false, theme: null, intro: null };
   for (const raw of argv) {
     if (raw === '--post') args.post = true;
+    else if (raw.startsWith('--theme=')) args.theme = raw.slice('--theme='.length);
+    else if (raw.startsWith('--intro=')) args.intro = raw.slice('--intro='.length);
     else if (raw === '--force') args.force = true;
     else if (raw === '--dry-run') args.dryRun = true;
     else if (raw === '--list-managers') args.listManagers = true;
@@ -1033,6 +1035,89 @@ function buildBlocks({ leagueName, gw, insights, elementInfo, managerCount, mapp
   return blocks;
 }
 
+// ---------------------------------------------------------------------------
+// Themes — a one-off re-skin of the same report: labels and wording only, the
+// numbers and award logic are untouched. Applied to the finished blocks.
+// A theme is requested with --theme=<name>, or once via
+// data/next-report-theme.json ({"theme": "christmas"}), which is deleted after
+// a successful post so only the next report is themed.
+// ---------------------------------------------------------------------------
+
+const THEME_REQUEST_PATH = new URL('./data/next-report-theme.json', import.meta.url);
+
+const THEMES = {
+  christmas: {
+    header: ({ gw, leagueName }) => `:christmas_tree: GW ${gw} Christmas Special — ${leagueName} :christmas_tree:`,
+    intro: "Merry Christmas, everyone. Here's how the week went, with a festive twist on the awards this time.",
+    footer: 'Happy Christmas from the bot. Back to normal service next week. :santa:',
+    // [label as buildBlocks writes it, festive label]. The plain name stays in
+    // brackets so it's still clear what each award is.
+    labels: [
+      [/:first_place_medal: \*Manager(s?) of the Week:\*/, ":santa: *Santa's Favourite (Manager$1 of the Week):*"],
+      [/:second_place_medal: \*Runner(s?) Up:\*/, ':gift: *Runner$1 Up:*'],
+      [/:sob: \*Bench Watch:\*/, ':christmas_tree: *Unopened Presents (Bench Watch):*'],
+      [/:muscle: \*Super Sub:\*/, ':gift: *Surprise Present (Super Sub):*'],
+      [/:zzz: \*Longest-Suffering Bench Warmer:\*/, ':snowman: *Left in the Cold (Longest-Suffering Bench Warmer):*'],
+      [/:bricks: \*The Wall:\*/, ':european_castle: *Snow Fort (The Wall):*'],
+      [/:grimacing: \*Hit Regret:\*/, ':cold_face: *Lump of Coal (Hit Regret):*'],
+      [/:chart_with_upwards_trend: \*On the Rise:\*/, ':star2: *Star on the Tree (On the Rise):*'],
+      [/:chart_with_downwards_trend: \*In Freefall:\*/, ':snowflake: *Falling Like Snow (In Freefall):*'],
+      [/:scales: \*Most Consistent:\*/, ':bell: *Ringing Steady (Most Consistent):*'],
+      [/:fire: \*In Form \(last (\d+) GWs\):\*/, ':fire: *Yule Log (In Form, last $1 GWs):*'],
+      [/:star: \*Player Highlights\*/, ':christmas_tree: *Player Highlights*'],
+    ],
+  },
+};
+
+// Puts a short intro section straight after the header block.
+function withIntro(blocks, text) {
+  const out = [...blocks];
+  out.splice(out.findIndex((b) => b.type === 'header') + 1, 0, {
+    type: 'section',
+    text: { type: 'mrkdwn', text },
+  });
+  return out;
+}
+
+function applyTheme(blocks, themeName, ctx) {
+  const theme = THEMES[themeName];
+  if (!theme) {
+    throw new Error(`Unknown theme "${themeName}" (available: ${Object.keys(THEMES).join(', ')})`);
+  }
+  const themed = blocks.map((b) => {
+    if (b.type === 'header') return { ...b, text: { ...b.text, text: theme.header(ctx) } };
+    if (b.type === 'section') {
+      let text = b.text.text;
+      for (const [pattern, replacement] of theme.labels) text = text.replace(pattern, replacement);
+      return { ...b, text: { ...b.text, text } };
+    }
+    return b;
+  });
+  // A hand-written intro (--intro) takes the place of the theme's stock line.
+  const withBlurb = withIntro(themed, ctx.intro ?? theme.intro);
+  withBlurb.push({ type: 'divider' }, { type: 'section', text: { type: 'mrkdwn', text: `_${theme.footer}_` } });
+  return withBlurb;
+}
+
+// The one-shot request file. Absent means "no theme"; a malformed one is a
+// loud error rather than a silently unthemed (or wrongly themed) post.
+async function readThemeRequest() {
+  const fs = await import('node:fs/promises');
+  try {
+    const parsed = JSON.parse(await fs.readFile(THEME_REQUEST_PATH, 'utf8'));
+    requireShape(parsed, (p) => typeof p?.theme === 'string', 'data/next-report-theme.json should look like {"theme": "christmas"}');
+    return parsed.theme;
+  } catch (err) {
+    if (err.code === 'ENOENT') return null;
+    throw new Error(`Failed to read data/next-report-theme.json: ${err.message}`);
+  }
+}
+
+async function clearThemeRequest() {
+  const fs = await import('node:fs/promises');
+  await fs.rm(THEME_REQUEST_PATH, { force: true });
+}
+
 function blocksToText(blocks) {
   const lines = [];
   for (const b of blocks) {
@@ -1150,7 +1235,18 @@ async function main() {
     elementLiveStats,
     gw
   );
-  const blocks = buildBlocks({ leagueName, gw, insights, elementInfo, managerCount: managers.length, mapping });
+  const requestedTheme = await readThemeRequest();
+  const themeName = args.theme ?? requestedTheme;
+  const plainBlocks = buildBlocks({ leagueName, gw, insights, elementInfo, managerCount: managers.length, mapping });
+  // --intro is a hand-written blurb for the top of the post (escaped, since
+  // it's free text going into Slack markup).
+  const intro = args.intro ? escapeMrkdwn(args.intro) : null;
+  const blocks = themeName
+    ? applyTheme(plainBlocks, themeName, { gw, leagueName, intro })
+    : intro
+      ? withIntro(plainBlocks, intro)
+      : plainBlocks;
+  if (themeName) console.error(`Using theme "${themeName}"`);
 
   console.log(blocksToText(blocks));
 
@@ -1165,6 +1261,11 @@ async function main() {
     console.error('Posting to Slack ...');
     await postToSlack(config.slackWebhookUrl, blocks);
     console.error('Posted to Slack.');
+    // The one-off request has been used, so the next report is back to normal.
+    if (requestedTheme && args.theme == null && !args.dryRun) {
+      await clearThemeRequest();
+      console.error('Cleared data/next-report-theme.json (one-off theme used)');
+    }
   }
 }
 

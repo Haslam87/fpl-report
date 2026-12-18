@@ -12,6 +12,10 @@ on:
         required: false
         type: boolean
         default: false
+      intro:
+        description: "Optional hand-written blurb for the top of the post"
+        required: false
+        type: string
   schedule:
     # Tuesday early morning (05:07 UTC), with a second attempt at 09:07 UTC —
     # after Monday night fixtures and bonus-point confirmation. GitHub cron
@@ -46,17 +50,19 @@ jobs:
           SLACK_WEBHOOK_URL: ${{ secrets.SLACK_WEBHOOK_URL }}
           GW_INPUT: ${{ inputs.gw }}
           FORCE: ${{ inputs.force }}
+          INTRO: ${{ inputs.intro }}
         run: |
           args=(--post)
           if [ -n "$GW_INPUT" ]; then args+=("--gw=$GW_INPUT"); fi
           if [ "$FORCE" = "true" ]; then args+=(--force); fi
+          if [ -n "$INTRO" ]; then args+=("--intro=$INTRO"); fi
           node fpl-report.js "${args[@]}"
 
       - name: Commit updated snapshot
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add data/last-standings.json
+          git add -A data
           if ! git diff --cached --quiet; then
             git commit -m "chore: update standings snapshot [skip ci]"
             git push
