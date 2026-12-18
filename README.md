@@ -69,6 +69,27 @@ Several of these need multiple gameweeks of history to say anything (streaks,
 consistency, bench-warmer) and will be silent for the first few runs — this
 is expected, not a bug.
 
+## Themes
+
+A one-off festive re-skin of the weekly report: new header, an intro line, themed
+award names (the plain name stays in brackets) and a sign-off. Numbers and award
+logic are unchanged.
+
+```
+node fpl-report.js --gw=15 --theme=christmas --dry-run   # preview
+```
+
+To theme just the *next* report, commit `data/next-report-theme.json`:
+
+```json
+{ "theme": "christmas" }
+```
+
+It's used by the next successful `--post` and then deleted (and the deletion is
+committed by the workflow along with the snapshot), so the report after that is
+back to normal. To cancel, delete the file. Themes live in `THEMES` in
+`fpl-report.js`.
+
 ## Snapshot
 
 `data/last-standings.json` stores last run's league standings, plus rolling
